@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(249,238,224);
+    padding: 20px;
+}
+h1{
+    margin: 20px;
+    font-weight: 800;
+}
+p{
+    margin: 20px;
+    font-size: 20px;
+}
+#dark ,#light{
+    border: none;
+    outline: none;
+    cursor: pointer;
+    height: 40px;
+    margin: 20px;
+    font-size: 15px;
+    border-radius: 8px;
+}
+#dark{
+    background-color: black;
+    color: white;
+    border: 2px solid white;
+}
+#light{
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+}
